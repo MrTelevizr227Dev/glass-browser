@@ -27,6 +27,18 @@
 
 ---
 
+### 📸 Скриншоты интерфейса
+
+<p align="center">
+  <img src="assets/1000002415.jpg" width="18%" alt="Главный экран" />
+  <img src="assets/1000002416.jpg" width="18%" alt="4PDA" />
+  <img src="assets/1000002417.jpg" width="18%" alt="Wikipedia" />
+  <img src="assets/1000002418.jpg" width="18%" alt="Настройки" />
+  <img src="assets/1000002419.jpg" width="18%" alt="Приватность и функции" />
+</p>
+
+---
+
 ### 🛠 Стек
 * **React Native + Expo (TypeScript)**
 * **Zustand** — управление вкладками и состоянием
