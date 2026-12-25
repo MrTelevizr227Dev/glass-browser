@@ -1,0 +1,40 @@
+﻿{
+    "expo":  {
+                 "name":  "GlassFlow",
+                 "slug":  "glass-browser",
+                 "version":  "1.0.0",
+                 "orientation":  "portrait",
+                 "icon":  "./assets/icon.png",
+                 "userInterfaceStyle":  "light",
+                 "ios":  {
+                             "supportsTablet":  true
+                         },
+                 "android":  {
+                                 "adaptiveIcon":  {
+                                                      "backgroundColor":  "#111318",
+                                                      "foregroundImage":  "./assets/adaptive-icon.png",
+                                                      "backgroundImage":  "./assets/android-icon-background.png",
+                                                      "monochromeImage":  "./assets/android-icon-monochrome.png"
+                                                  },
+                                 "predictiveBackGestureEnabled":  false,
+                                 "package":  "com.loshka.glassbrowser"
+                             },
+                 "web":  {
+                             "favicon":  "./assets/favicon.png"
+                         },
+                 "plugins":  [
+                                 "expo-sqlite",
+                                 "expo-status-bar"
+                             ],
+                 "extra":  {
+                               "eas":  {
+                                           "projectId":  "30098f13-cb81-4f0d-8c5b-7788a68ddef8"
+                                       }
+                           },
+                 "splash":  {
+                                "backgroundColor":  "#111318",
+                                "resizeMode":  "contain",
+                                "image":  "./assets/splash-icon.png"
+                            }
+             }
+}
