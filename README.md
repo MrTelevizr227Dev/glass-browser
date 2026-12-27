@@ -28,16 +28,6 @@
 ---
 
 ### 📸 Скриншоты интерфейса
-
-<p align="center">
-  <img src="assets/1000002415.jpg" width="18%" alt="Главный экран" />
-  <img src="assets/1000002416.jpg" width="18%" alt="4PDA" />
-  <img src="assets/1000002417.jpg" width="18%" alt="Wikipedia" />
-  <img src="assets/1000002418.jpg" width="18%" alt="Настройки" />
-  <img src="assets/1000002419.jpg" width="18%" alt="Приватность и функции" />
-</p>
-
-Новая Версия (1.0.2)
 <img width="1080" height="2400" alt="1000002504" src="https://github.com/user-attachments/assets/6d9fea84-f62c-407c-b888-00d4901ff23b" />
 
 ---
