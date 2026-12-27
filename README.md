@@ -37,6 +37,9 @@
   <img src="assets/1000002419.jpg" width="18%" alt="Приватность и функции" />
 </p>
 
+Новая Версия (1.0.2)
+<img width="1080" height="2400" alt="1000002504" src="https://github.com/user-attachments/assets/6d9fea84-f62c-407c-b888-00d4901ff23b" />
+
 ---
 
 ### 🛠 Стек
